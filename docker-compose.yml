@@ -1,0 +1,37 @@
+services:
+  livekit:
+    image: livekit/livekit-server:latest
+    container_name: livekit-server
+    restart: always
+    command: --config /app/livekit.yaml
+    volumes:
+      - ./livekit.yaml:/app/livekit.yaml
+    ports:
+      # HTTP API and signaling
+      - "7880:7880"
+      # TURN/TLS
+      - "7881:7881"
+      # TURN/UDP
+      - "443:443/udp"
+      # WebRTC ICE
+      - "50000-50100:50000-50100/udp"
+    environment:
+      - LIVEKIT_KEYS_API_KEY=c01c6ab0347df68f
+      - LIVEKIT_KEYS_API_SECRET=3619cfe93c78bf08a1a62bf4717f6353
+    depends_on:
+      - redis
+
+  redis:
+    image: redis:7-alpine
+    container_name: livekit-redis
+    command: redis-server --appendonly yes
+    restart: always
+    volumes:
+      - redis_data:/data
+
+volumes:
+  redis_data:
+
+networks:
+  default:
+    name: livekit-network

@@ -1,0 +1,17 @@
+port: 7880
+
+rtc:
+  tcp_port: 7881
+  port_range_start: 50000
+  port_range_end: 50100
+  use_external_ip: false
+
+keys:
+  c01c6ab0347df68f: 3619cfe93c78bf08a1a62bf4717f6353
+
+logging:
+  json: false
+  level: info
+
+redis:
+  address: redis:6379

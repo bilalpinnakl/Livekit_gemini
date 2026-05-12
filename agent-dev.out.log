@@ -1,0 +1,2031 @@
+    15:36:12.535 DEBUG    asyncio            Using proactor: IocpProactor  
+    15:36:12.556 DEV      livekit.agents     Watching                          
+                                             C:\Users\DELL\Documents\Pinnakl…  
+    15:36:17.441 DEBUG    asyncio            Using proactor: IocpProactor  
+    15:36:17.469 INFO     livekit.agents     starting worker  
+                                         {"version": "1.5.8", "rtc-version": 
+"1.1.7"}
+    15:36:17.477 INFO     livekit.agents     plugin registered  
+                                         {"plugin": "livekit.plugins.google", 
+"version": "1.5.8"}
+    15:36:17.487 INFO     livekit.agents     HTTP server listening on :60474  
+    15:36:17.503 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_MQvDrFLF3RWk", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    15:36:52.447 INFO     livekit.agents     received job request  
+                                         {"job_id": "AJ_BHQcivDA7Aaj", 
+"dispatch_id": "AD_sbYoyEoBEA2Y", "room": "test-room", "room_id": 
+"RM_8C5eaiaYAf43", "agent_name": "gemini-assistant", "resuming": false, 
+"enable_recording": false}
+    15:36:52.466 DEBUG    livekit.agents     received assignment  
+                                         {"agent_name": "gemini-assistant", 
+"room_id": "RM_8C5eaiaYAf43", "room": "test-room", "job_id": "AJ_BHQcivDA7Aaj",
+"dispatch_id": "AD_sbYoyEoBEA2Y", "enable_recording": false}
+    15:36:52.474 WARNING  livekit.agents     no warmed process available for   
+                                             job, waiting for one to be        
+                                             created                           
+                                         {"job_id": "AJ_BHQcivDA7Aaj"}
+    15:36:52.485 INFO     livekit.agents     initializing job runner  
+                                         {"tid": 12952}
+    15:36:52.489 DEBUG    asyncio            Using proactor: IocpProactor  
+    15:36:52.491 INFO     livekit.agents     job runner initialized  
+                                         {"tid": 12952, "elapsed_time": 0.0}
+    15:36:52.506 WARNING  livekit.…ns.google 'gemini-3.1-flash-live-preview'   
+                                             has limited mid-session update    
+                                             support. instructions, chat       
+                                             context, and tool updates will    
+                                             not be applied until the next     
+                                             session.                          
+    15:36:52.522 DEBUG    livekit.agents     input stream attached  
+                                         {"participant": null, "source": 
+"SOURCE_UNKNOWN", "accepted_sources": ["SOURCE_MICROPHONE"]}
+    15:36:52.528 WARNING  google_g…pi_client Both GOOGLE_API_KEY and           
+                                             GEMINI_API_KEY are set. Using     
+                                             GOOGLE_API_KEY.                   
+    15:36:52.778 DEBUG    livekit.…ns.google connecting to Gemini Realtime     
+                                             API...                            
+    15:37:02.520 WARNING  livekit.agents     The room connection was not       
+                                             established within 10 seconds     
+                                             after calling job_entry. This     
+                                             might mean that                   
+                                             job_ctx.connect() was never       
+                                             invoked, or that no AgentSession  
+                                             with an active RoomIO has been    
+                                             started.                          
+    15:37:07.570 WARNING  livekit            livekit::rtc_engine:434:livekit…  
+                                             - failed to connect:              
+                                             Connection("wait_pc_connection    
+                                             timed out"), retrying... (1/3)    
+    15:37:22.705 WARNING  livekit.agents     entrypoint did not exit in time,  
+                                             cancelling                        
+    15:37:22.712 WARNING  livekit.agents     The job task completed without    
+                                             establishing a connection or      
+                                             performing a proper shutdown.     
+                                             Ensure that                       
+                                             job_ctx.connect()/job_ctx.shutd…  
+                                             is called and the job is          
+                                             correctly finalized.              
+    15:37:22.735 DEBUG    livekit.agents     shutting down job task  
+                                         {"reason": "", "user_initiated": 
+false}
+    15:37:22.741 DEBUG    livekit.agents     job exiting  
+                                         {"reason": "", "tid": 12952, "job_id":
+"AJ_BHQcivDA7Aaj", "room_id": "RM_8C5eaiaYAf43"}
+    15:37:22.744 DEBUG    livekit.agents     http_session(): closing the       
+                                             httpclient ctx                    
+    15:37:22.755 DEBUG    livekit.agents     http_session(): creating a new    
+                                             httpclient ctx                    
+    15:37:22.849 WARNING  livekit            livekit::rtc_engine:434:livekit…  
+                                             - failed to connect:              
+                                             Connection("wait_pc_connection    
+                                             timed out"), retrying... (2/3)    
+    15:37:23.009 ERROR    livekit            livekit::rtc_engine::rtc_sessio…  
+                                             - Publisher pc state failed       
+    15:37:37.894 WARNING  livekit            livekit::rtc_engine:434:livekit…  
+                                             - failed to connect:              
+                                             Connection("wait_pc_connection    
+                                             timed out"), retrying... (3/3)    
+    15:37:38.040 ERROR    livekit            livekit::rtc_engine::rtc_sessio…  
+                                             - Subscriber pc state failed      
+    15:37:38.056 ERROR    livekit            livekit::rtc_engine::rtc_sessio…  
+                                             - Publisher pc state failed       
+    15:37:52.933 ERROR    livekit            livekit_ffi::server::room:287:l…  
+                                             - error while connecting to a     
+                                             room: engine: connection error:   
+                                             wait_pc_connection timed out      
+    15:41:47.639 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    15:41:47.705 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    15:41:50.258 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    15:41:55.054 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_EkgCTzp3ShAF", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    16:07:16.999 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    16:07:17.041 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:07:19.090 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:07:23.110 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 6s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:07:31.431 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 8s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    16:07:39.492 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_94PxH7JDas2m", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    16:18:22.823 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    16:18:22.864 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:18:24.902 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:18:28.951 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 6s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:18:37.306 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 8s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    16:18:47.409 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_YoyZQXBB8HKb", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    16:19:56.603 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    16:19:56.655 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:20:00.980 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    16:20:05.040 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_C2hch5AYJUof", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    16:26:07.208 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    16:26:07.267 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:26:09.558 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    16:26:13.590 INFO     livekit.agents     registered worker  
+                                         {"agent_name": "gemini-assistant", 
+"id": "AW_XpQg9nqxynPE", "url": "ws://localhost:7880", "region": "", 
+"protocol": 17}
+    18:31:25.298 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 0s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1085, in _connection_task
+    await self._run_ws(ws)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1167, in _run_ws
+    await asyncio.gather(*tasks)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1139, in _recv_task
+    raise Exception("worker connection closed unexpectedly")
+Exception: worker connection closed unexpectedly
+
+    18:31:25.821 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 2s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    18:31:27.907 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 4s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 766, in _connect_and_send_request
+    await resp.start(conn)
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client_reqrep.py", line 539, in start
+    message, payload = await protocol.read()  # type: ignore[union-attr]
+                       ^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\streams.py", line 707, in read
+    await self._waiter
+aiohttp.client_exceptions.ServerDisconnectedError: Server disconnected
+
+    18:33:28.067 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 6s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    21:33:37.856 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 8s                    
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 87, in start_connection
+    sock, _, _ = await _staggered.staggered_race(
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 165, in staggered_race
+    done = await _wait_one(
+           ^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 46, in _wait_one
+    return await wait_next
+           ^^^^^^^^^^^^^^^
+asyncio.exceptions.CancelledError
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 632, in _request
+    with timer:
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\helpers.py", line 713, in __exit__
+    raise asyncio.TimeoutError from exc_val
+TimeoutError
+
+    09:55:20.223 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1574, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1190, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1221, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\base_events.py", line 868, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\socket.py", line 974, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1580, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host 
+localhost:7880 ssl:default [getaddrinfo failed]
+
+    09:55:32.762 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:55:45.104 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:55:57.437 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:56:09.798 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:56:22.127 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:56:34.443 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:56:46.758 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:56:59.104 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:57:11.409 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:57:23.746 WARNING  livekit.agents     failed to connect to livekit,     
+                                             retrying in 10s                   
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1310, in _wrap_create_connection
+    sock = await aiohappyeyeballs.start_connection(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 127, in start_connection
+    raise first_exception
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\_staggered.py", line 132, in run_one_coro
+    result = await coro_fn()
+             ^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohappyeyeballs\impl.py", line 208, in _connect_sock
+    await loop.sock_connect(sock, address)
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\proactor_events.py", line 726, in sock_connect
+    return await self._proactor.connect(sock, address)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 854, in _poll
+    value = callback(transferred, key, ov)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\AppData\Roaming\uv\python\cpython-3.11.14-windows-x86_64-none\Li
+b\asyncio\windows_events.py", line 641, in finish_connect
+    ov.getresult()
+ConnectionRefusedError: [WinError 1225] The remote computer refused the network
+connection
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1042, in _connection_task
+    ws = await self._http_session.ws_connect(
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 1087, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 788, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\client.py", line 742, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 672, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1251, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1623, in _create_direct_connection
+    raise last_exc
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1592, in _create_direct_connection
+    transp, proto = await self._wrap_create_connection(
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\aiohttp\connector.py", line 1333, in _wrap_create_connection
+    raise client_error(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorError: Cannot connect to host 
+localhost:7880 ssl:default [The remote computer refused the network connection]
+
+    09:57:36.078 ERROR    livekit.agents     Error in _connection_task  
+Traceback (most recent call last):
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\utils\log.py", line 17, in async_fn_logs
+    return await fn(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File 
+"C:\Users\DELL\Documents\Pinnakl\livekit_gemini\gemini-agent\.venv\Lib\site-pac
+kages\livekit\agents\worker.py", line 1092, in _connection_task
+    raise RuntimeError(
+RuntimeError: failed to connect to livekit after 16 attempts
+
